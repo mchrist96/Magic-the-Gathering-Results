@@ -1,6 +1,6 @@
 Deck,Owner,Games Played,Wins,Win Rate,Average Placement,Last Place Count
 "Nelly Borca, Impulsive Accuser",Mitchell,5,2,0.400,1.600,2
-"Pantlaza, Sun-Favored (H)",Hunter,9,4,0.444,1.889,2
+"Pantlaza, Sun-Favored (H)",Hunter,10,4,0.400,2,2
 The Wise Mothman,Hunter,10,4,0.400,2,3
 "Ashling, the Limitless",Eric,5,2,0.400,2,2
 "Leonardo, the Balance & Michelangelo, the Heart",Harrison,6,1,0.167,2.167,0
@@ -11,5 +11,5 @@ Queen Marchesa,Mitchell,6,0,0,2.167,2
 Ms. Bumbleflower,Eric,6,1,0.167,2.333,2
 Edgar Markov,Mitchell,5,0,0,2.400,1
 "Sauron, the Dark Lord",Harrison,8,0,0,2.500,5
+"Terra, Herald of Hope",Eric,6,1,0.167,2.833,5
 "Cloud, Ex-SOLDIER",Hunter,10,1,0.100,2.900,7
-"Terra, Herald of Hope",Eric,5,0,0,3.200,5

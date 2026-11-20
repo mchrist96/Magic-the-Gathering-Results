@@ -8,14 +8,14 @@ Lucius the Eternal,Mitchell,1,1,1,1,0
 Zurgo Stormrender,Harrison,1,1,1,1,0
 "Nelly Borca, Impulsive Accuser",Mitchell,5,2,0.400,1.600,2
 "Teval, the Balanced Scale",Harrison,4,2,0.500,1.750,0
-"Pantlaza, Sun-Favored (H)",Hunter,9,4,0.444,1.889,2
+"Pantlaza, Sun-Favored (H)",Hunter,10,4,0.400,2,2
 The Wise Mothman,Hunter,10,4,0.400,2,3
 "Ashling, the Limitless",Eric,5,2,0.400,2,2
 Sonic the Hedgehog,Harrison,4,1,0.250,2,2
+"Krenko, Mob Boss",Harrison,3,0,0,2,0
 "Alela, Cunning Conqueror",Eric,2,1,0.500,2,0
 "Anikthea, Hand of Erebos",Mitchell,2,1,0.500,2,0
 Hakbal of the Surging Soul,Eric,2,1,0.500,2,0
-"Krenko, Mob Boss",Harrison,2,0,0,2,0
 """Tidus",Hunter,1,0,0,2,1
 "Wayta, Trainer Prodigy",Harrison,1,0,0,2,0
 "Yuna's Guardian""",Harrison,1,0,0,2,1
@@ -35,12 +35,12 @@ Dr. Eggman,Harrison,2,0,0,2.500,1
 "Pantlaza, Sun-Favored (E)",Eric,3,1,0.333,2.667,2
 Zoyowa Lava-Tongue,Mitchell,3,0,0,2.667,2
 "Shiko and Narset, Unified",Harrison,4,0,0,2.750,3
+"Terra, Herald of Hope",Eric,6,1,0.167,2.833,5
 "Cloud, Ex-SOLDIER",Hunter,10,1,0.100,2.900,7
 Ureni of the Unwritten,Harrison,3,0,0,3,2
 "Omo, Queen of Vesuva",Mitchell,2,0,0,3,1
 "Thurid, Mare of Destiny",Eric,2,0,0,3,0
 "Bifur, Melodic Rider",Harrison,1,0,0,3,0
 The Ur-Dragon,Harrison,1,0,0,3,0
-"Terra, Herald of Hope",Eric,5,0,0,3.200,5
-"Auntie Ool, Cursewretch",Mitchell,1,0,0,4,1
+"Auntie Ool, Cursewretch",Mitchell,2,0,0,4,2
 "Gimbal, Gremlin Prodigy",Harrison,1,0,0,4,1
