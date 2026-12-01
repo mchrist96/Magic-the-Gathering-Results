@@ -29,7 +29,7 @@ Expected filenames:
 | Harrison | Leonardo, the Balance & Michelangelo, the Heart | `leonardo-the-balance-michelangelo-the-heart.png` |
 | Harrison | Sauron, the Dark Lord | `sauron-the-dark-lord.png` |
 | Harrison | Shiko and Narset, Unified | `shiko-and-narset-unified.png` |
-| Harrison | Sliver Gravemother | `sliver-gravemother.png` |
+| Harrison | Sliver Hivelord | `sliver-hivelord.png` |
 | Harrison | Sonic the Hedgehog | `sonic-the-hedgehog.png` |
 | Harrison | Teval, the Balanced Scale | `teval-the-balanced-scale.png` |
 | Harrison | The Ur-Dragon | `the-ur-dragon.png` |

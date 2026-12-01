@@ -1,7 +1,7 @@
 Owner,Deck,Games Played,Wins,Win Rate,Average Placement,Last Place Count
-Mitchell,Lucius the Eternal,1,1,1,1,0
 Mitchell,"Oloro, Ageless Ascetic",1,1,1,1,0
 Mitchell,"Anikthea, Hand of Erebos",2,1,0.500,2,0
+Mitchell,Lucius the Eternal,2,1,0.500,1.500,0
 Mitchell,"Nelly Borca, Impulsive Accuser",5,2,0.400,1.600,2
 Mitchell,"Zimone, Mystery Unraveler",6,2,0.333,2.167,3
 Mitchell,"Braids, Arisen Nightmare",4,1,0.250,2.500,2
@@ -17,8 +17,8 @@ Eric,Fire Lord Azula,1,1,1,1,0
 Eric,"Alela, Cunning Conqueror",2,1,0.500,2,0
 Eric,"Frodo, Adventurous Hobbit & Sam, Loyal Attendant",2,1,0.500,2.500,1
 Eric,Hakbal of the Surging Soul,2,1,0.500,2,0
+Eric,Invisible Woman,4,2,0.500,2,2
 Eric,"Ashling, the Limitless",5,2,0.400,2,2
-Eric,Invisible Woman,3,1,0.333,2.333,2
 Eric,"Pantlaza, Sun-Favored (E)",3,1,0.333,2.667,2
 Eric,Ms. Bumbleflower,6,1,0.167,2.333,2
 Eric,"Terra, Herald of Hope",6,1,0.167,2.833,5
@@ -26,22 +26,20 @@ Eric,"Chatterfang, Squirrel General",4,0,0,2.250,3
 Eric,"Thurid, Mare of Destiny",2,0,0,3,0
 Hunter,"Pantlaza, Sun-Favored (H)",10,4,0.400,2,2
 Hunter,The Wise Mothman,10,4,0.400,2,3
-Hunter,"Tidus, Yuna's Guardian",9,1,0.111,2.222,5
 Hunter,"Cloud, Ex-SOLDIER",10,1,0.100,2.900,7
-Hunter,"""Tidus",1,0,0,2,1
+Hunter,"Tidus, Yuna's Guardian",10,1,0.100,2.200,6
 Harrison,"Doctor Doom, King of Latveria",3,3,1,1,0
 Harrison,Zurgo Stormrender,1,1,1,1,0
 Harrison,"Teval, the Balanced Scale",4,2,0.500,1.750,0
 Harrison,Sonic the Hedgehog,4,1,0.250,2,2
 Harrison,"Leonardo, the Balance & Michelangelo, the Heart",6,1,0.167,2.167,0
 Harrison,"Bifur, Melodic Rider",1,0,0,3,0
-Harrison,Dr. Eggman,2,0,0,2.500,1
+Harrison,Dr. Eggman,3,0,0,2.333,2
 Harrison,"Gimbal, Gremlin Prodigy",1,0,0,4,1
 Harrison,"Krenko, Mob Boss",3,0,0,2,0
 Harrison,"Sauron, the Dark Lord",8,0,0,2.500,5
 Harrison,"Shiko and Narset, Unified",4,0,0,2.750,3
+Harrison,Sliver Hivelord,1,0,0,3,1
 Harrison,The Ur-Dragon,1,0,0,3,0
 Harrison,Ureni of the Unwritten,3,0,0,3,2
 Harrison,"Wayta, Trainer Prodigy",1,0,0,2,0
-Harrison,"Yuna's Guardian""",1,0,0,2,1
-Harrison,Sliver Gravemother,0,0,,,0
