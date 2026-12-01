@@ -26,6 +26,7 @@ Expected filenames:
 | Harrison | Dr. Eggman | `dr-eggman.png` |
 | Harrison | Gimbal, Gremlin Prodigy | `gimbal-gremlin-prodigy.png` |
 | Harrison | Krenko, Mob Boss | `krenko-mob-boss.png` |
+| Harrison | Lathliss, Dragon Queen | `lathliss-dragon-queen.png` |
 | Harrison | Leonardo, the Balance & Michelangelo, the Heart | `leonardo-the-balance-michelangelo-the-heart.png` |
 | Harrison | Sauron, the Dark Lord | `sauron-the-dark-lord.png` |
 | Harrison | Shiko and Narset, Unified | `shiko-and-narset-unified.png` |
