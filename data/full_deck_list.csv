@@ -1,7 +1,7 @@
 Owner,Deck,Games Played,Wins,Win Rate,Average Placement,Last Place Count
-Mitchell,"Oloro, Ageless Ascetic",1,1,1,1,0
 Mitchell,"Anikthea, Hand of Erebos",2,1,0.500,2,0
 Mitchell,Lucius the Eternal,2,1,0.500,1.500,0
+Mitchell,"Oloro, Ageless Ascetic",2,1,0.500,2.500,1
 Mitchell,"Nelly Borca, Impulsive Accuser",5,2,0.400,1.600,2
 Mitchell,"Omo, Queen of Vesuva",3,1,0.333,2.333,1
 Mitchell,"Zimone, Mystery Unraveler",6,2,0.333,2.167,3
@@ -11,8 +11,8 @@ Mitchell,Queen Marchesa,7,1,0.143,2,2
 Mitchell,"Auntie Ool, Cursewretch",2,0,0,4,2
 Mitchell,Edgar Markov,5,0,0,2.400,1
 Mitchell,Zoyowa Lava-Tongue,3,0,0,2.667,2
-Eric,Avatar Aang,4,4,1,1,0
 Eric,"Bruvac, the Grandiloquent",1,1,1,1,0
+Eric,Avatar Aang,5,4,0.800,1.200,0
 Eric,"Alela, Cunning Conqueror",2,1,0.500,2,0
 Eric,Fire Lord Azula,2,1,0.500,2,1
 Eric,"Frodo, Adventurous Hobbit & Sam, Loyal Attendant",2,1,0.500,2.500,1
@@ -25,10 +25,10 @@ Eric,"Terra, Herald of Hope",6,1,0.167,2.833,5
 Eric,"Chatterfang, Squirrel General",5,0,0,2.200,4
 Eric,"Thurid, Mare of Destiny",3,0,0,3,1
 Hunter,"Pantlaza, Sun-Favored (H)",11,5,0.455,1.909,2
-Hunter,The Wise Mothman,10,4,0.400,2,3
+Hunter,The Wise Mothman,11,4,0.364,2.091,3
 Hunter,"Cloud, Ex-SOLDIER",10,1,0.100,2.900,7
 Hunter,"Tidus, Yuna's Guardian",10,1,0.100,2.200,6
-Harrison,"Doctor Doom, King of Latveria",3,3,1,1,0
+Harrison,"Doctor Doom, King of Latveria",4,4,1,1,0
 Harrison,Zurgo Stormrender,1,1,1,1,0
 Harrison,"Teval, the Balanced Scale",4,2,0.500,1.750,0
 Harrison,Sonic the Hedgehog,4,1,0.250,2,2
